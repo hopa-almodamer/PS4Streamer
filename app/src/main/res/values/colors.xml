@@ -1,0 +1,13 @@
+<resources>
+    <color name="app_bg">#0A0E17</color>
+    <color name="surface">#121827</color>
+    <color name="surface_2">#182033</color>
+    <color name="border">#232D44</color>
+    <color name="text_main">#EAEEF7</color>
+    <color name="text_muted">#8691A8</color>
+    <color name="accent">#2F6FED</color>
+    <color name="accent_2">#00D4B5</color>
+    <color name="danger">#FF4D5E</color>
+    <color name="good">#2ED37A</color>
+    <color name="white">#FFFFFF</color>
+</resources>

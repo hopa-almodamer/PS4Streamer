@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.PS4Streamer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/app_bg</item>
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorSecondary">@color/accent_2</item>
+        <item name="android:statusBarColor">@color/app_bg</item>
+    </style>
+</resources>

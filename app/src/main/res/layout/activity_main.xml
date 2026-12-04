@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/app_name"
+            android:textColor="@color/accent"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="@string/by_dev"
+            android:textColor="@color/text_muted"
+            android:textSize="13sp" />
+
+        <!-- status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_surface_rounded"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <View
+                android:id="@+id/statusDot"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/dot_offline" />
+
+            <TextView
+                android:id="@+id/statusText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/status_offline"
+                android:textColor="@color/text_main" />
+        </LinearLayout>
+
+        <!-- tiktok settings -->
+        <TextView style="@style/SectionLabel" android:text="@string/section_tiktok" />
+
+        <EditText
+            android:id="@+id/rtmpUrlInput"
+            style="@style/InputField"
+            android:hint="@string/hint_rtmp_url" />
+
+        <EditText
+            android:id="@+id/streamKeyInput"
+            style="@style/InputField"
+            android:layout_marginTop="8dp"
+            android:inputType="textPassword"
+            android:hint="@string/hint_stream_key" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/hint_key_warning"
+            android:textColor="@color/text_muted"
+            android:textSize="11sp" />
+
+        <!-- quality -->
+        <TextView style="@style/SectionLabel" android:text="@string/section_quality" />
+        <RadioGroup
+            android:id="@+id/qualityGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/q720"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="@string/q_720"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/q1080"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/q_1080"
+                android:textColor="@color/text_main" />
+        </RadioGroup>
+
+        <!-- audio -->
+        <TextView style="@style/SectionLabel" android:text="@string/section_audio" />
+        <RadioGroup
+            android:id="@+id/audioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/audioMic"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:checked="true"
+                android:text="@string/audio_mic"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/audioSystem"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/audio_system"
+                android:textColor="@color/text_main" />
+
+            <RadioButton
+                android:id="@+id/audioBoth"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/audio_both"
+                android:textColor="@color/text_main" />
+        </RadioGroup>
+
+        <!-- edit mode -->
+        <TextView style="@style/SectionLabel" android:text="@string/section_edit" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_surface_rounded"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/edit_enable"
+                    android:textColor="@color/text_main"
+                    android:textStyle="bold" />
+
+                <Switch
+                    android:id="@+id/editModeSwitch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/editPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <Button
+                    android:id="@+id/pickImageBtn"
+                    style="@style/GhostButton"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/pick_image" />
+
+                <ImageView
+                    android:id="@+id/overlayPreview"
+                    android:layout_width="wrap_content"
+                    android:layout_height="120dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="8dp"
+                    android:adjustViewBounds="true"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/overlay_text_enable"
+                        android:textColor="@color/text_main"
+                        android:textStyle="bold" />
+
+                    <Switch
+                        android:id="@+id/textOverlaySwitch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/overlayTextInput"
+                    style="@style/InputField"
+                    android:layout_marginTop="8dp"
+                    android:hint="@string/overlay_text_hint" />
+
+                <RadioGroup
+                    android:id="@+id/positionGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/posTop"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:checked="true"
+                        android:text="@string/pos_top"
+                        android:textColor="@color/text_main" />
+
+                    <RadioButton
+                        android:id="@+id/posCenter"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/pos_center"
+                        android:textColor="@color/text_main" />
+
+                    <RadioButton
+                        android:id="@+id/posBottom"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/pos_bottom"
+                        android:textColor="@color/text_main" />
+                </RadioGroup>
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/startStopBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_cta"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:text="@string/btn_start"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/openRemotePlayBtn"
+            style="@style/GhostButton"
+            android:layout_marginTop="10dp"
+            android:text="@string/btn_open_remote_play" />
+
+        <Button
+            android:id="@+id/manageDevicesBtn"
+            style="@style/GhostButton"
+            android:layout_marginTop="10dp"
+            android:text="@string/btn_manage_devices" />
+
+    </LinearLayout>
+</ScrollView>

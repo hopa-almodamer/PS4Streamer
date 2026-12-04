@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">PS4 Streamer</string>
+    <string name="by_dev">بواسطة Hopa</string>
+
+    <string name="section_live">البث المباشر</string>
+    <string name="status_offline">غير متصل — جهّز بيانات البث</string>
+    <string name="status_live">متصل — البث جارٍ الآن</string>
+
+    <string name="section_tiktok">إعدادات TikTok LIVE</string>
+    <string name="hint_rtmp_url">rtmp://…/live/</string>
+    <string name="hint_stream_key">الصق مفتاح البث هنا</string>
+    <string name="hint_key_warning">لا تشارك مفتاح البث مع أي شخص.</string>
+
+    <string name="section_quality">جودة الفيديو</string>
+    <string name="q_720">720p · 30 FPS · 2.5 Mbps</string>
+    <string name="q_1080">1080p · 30 FPS · 4.5 Mbps</string>
+
+    <string name="section_audio">مصدر الصوت</string>
+    <string name="audio_mic">مايك الهاتف</string>
+    <string name="audio_system">صوت النظام</string>
+    <string name="audio_both">المايك + صوت النظام</string>
+    <string name="audio_needs_api29">صوت النظام يحتاج أندرويد 10 فأعلى — غير متاح على جهازك، تم اختيار المايك تلقائياً</string>
+
+    <string name="btn_manage_devices">إدارة الأجهزة المقترنة</string>
+    <string name="pairing_title">إقران جهاز PS4</string>
+    <string name="pairing_ip_hint">عنوان IP لجهاز PS4 (مثال: 192.168.1.10)</string>
+    <string name="pairing_pin_hint">رمز الإقران المكوّن من 8 أرقام (من إعدادات الكونسول)</string>
+    <string name="pairing_account_hint">PSN Account ID (Base64) — اختياري الآن، مطلوب لاحقاً للاتصال الفعلي</string>
+    <string name="pairing_nickname_hint">اسم تعرفه فيه (مثال: بلايستيشن الصالة)</string>
+    <string name="pairing_pin_help">من جهاز الـ PS4: Settings ← Remote Play ← Link Device، يطلع رمز 8 أرقام صالح لمرة وحدة فقط.</string>
+    <string name="pairing_save_btn">حفظ وإقران</string>
+    <string name="pairing_empty">ما فيه أجهزة محفوظة بعد</string>
+    <string name="pairing_use_btn">استخدام</string>
+    <string name="pairing_delete_btn">حذف</string>
+    <string name="pairing_saved_toast">تم الحفظ — الإقران الفعلي بالبروتوكول لسه ناقص (شوف INTEGRATION_CHIAKI.md)</string>
+    <string name="pairing_fill_required">عبّي عنوان IP ورمز الإقران على الأقل</string>
+
+    <string name="section_edit">وضع تعديل الشاشة</string>
+    <string name="edit_enable">تفعيل وضع التعديل</string>
+    <string name="pick_image">➕ إضافة صورة فوق البث</string>
+    <string name="overlay_text_enable">كتابة نص على الشاشة</string>
+    <string name="overlay_text_hint">اكتب النص الذي سيظهر فوق البث</string>
+    <string name="pos_top">أعلى</string>
+    <string name="pos_center">وسط</string>
+    <string name="pos_bottom">أسفل</string>
+
+    <string name="btn_start">بدء البث ومشاركة الشاشة</string>
+    <string name="btn_stop">إيقاف البث</string>
+    <string name="btn_open_remote_play">فتح PS Remote Play</string>
+
+    <string name="need_overlay_permission">فعّل إذن \"العرض فوق التطبيقات الأخرى\" لـ PS4 Streamer لإظهار الصورة/النص فوق البث</string>
+    <string name="need_capture_permission">يجب الموافقة على مشاركة الشاشة لبدء البث</string>
+
+    <string name="notif_channel_name">بث PS4 Streamer</string>
+    <string name="notif_title">PS4 Streamer يبث الآن</string>
+    <string name="notif_text">اضغط لإيقاف البث</string>
+
+    <string name="remote_play_package">com.playstation.remoteplay</string>
+</resources>
