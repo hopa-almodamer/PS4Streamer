@@ -17,6 +17,17 @@ android {
 
     buildFeatures {
         viewBinding = true
+        dataBinding = true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
     }
 
     compileOptions {
@@ -34,14 +45,5 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("com.google.android.material:material:1.12.0")
     implementation("androidx.activity:activity-ktx:1.9.2")
-
-    // Screen capture -> RTMP encoder/streamer.
-    // Confirmed artifact id from the project's own docs/releases: "library"
-    // (earlier drafts of this file had this wrong as ":rtmp:").
     implementation("com.github.pedroSG94.RootEncoder:library:2.4.5")
-
-    // Real PS4/PS5 Remote Play engine — optional, see INTEGRATION_CHIAKI.md.
-    // AGPL-3.0: enabling this means your whole app's source must be made
-    // available to anyone who uses it, network use included.
-    // implementation(project(":chiaki-ng-android"))
 }
